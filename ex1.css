@@ -1,11 +1,17 @@
-.custom-button {
-  padding: 10px 25px;
-  font-size: 24px;
-  background-color: #eee;
-  cursor: pointer;
+.container {
+  text-align: center;
+}
 
-  border-top: 3px solid red;
-  border-right: 6px dotted blueviolet;
-  border-bottom: 8px double green;
-  border-left: 15px solid purple;
+.button {
+  font-size: 22px;
+  padding: 10px;
+  padding-top: 5px;
+  width: 120px;
+  height: 50px;
+  border: none;
+  border-top: 4px solid red;
+  border-right: 8px dotted #c20acc;
+  border-bottom: 10px double #10e65e;
+  border-left: 8px solid #4c395c;
+  box-shadow: inset 6px 0 0 0 #c20acc; 
 }
